@@ -43,9 +43,9 @@ On an iPhone, open Calendar and tap **Calendars**. Tap the info button next to t
 
 ## Sources
 
-- [Google Calendar Help: Share a calendar, secret address in iCal format](https://support.google.com/calendar/answer/37648)
+- [Google Calendar Help: Sync your calendar with another computer application](https://support.google.com/calendar/answer/37648)
 - [Microsoft Support: Share an Outlook calendar as view-only with others](https://support.microsoft.com/outlook/sharing/share-an-outlook-calendar-as-view-only-with-others)
-- [Microsoft Support: Introduction to publishing internet calendars](https://support.microsoft.com/en-us/outlook/introduction-to-publishing-internet-calendars)
+- [Microsoft Support: Introduction to publishing Internet Calendars](https://support.microsoft.com/en-us/outlook/introduction-to-publishing-internet-calendars)
 - [Apple Support: Share a calendar on iCloud.com](https://support.apple.com/guide/icloud/share-a-calendar-mm6b1a9479/icloud)
 - [Apple Support: Share iCloud calendars on iPhone](https://support.apple.com/guide/iphone/share-icloud-calendars-iph7613c4fb/ios)
 

@@ -49,6 +49,6 @@ The app that used the password is signed out until you make a new one. To remove
 
 - [Apple Support: Sign in to apps with your Apple Account using app-specific passwords](https://support.apple.com/en-us/102654)
 - [Apple Support: Two-factor authentication for Apple Account](https://support.apple.com/en-us/102660)
-- [Apple Support: Sign in to third-party apps with your Apple Account](https://support.apple.com/121539)
+- [Apple Support: Access your iCloud Mail, Calendar, and Contacts in third-party apps](https://support.apple.com/121539)
 
 Longer version, with more checks: https://syncdate.app/blog/icloud-app-specific-password-calendar

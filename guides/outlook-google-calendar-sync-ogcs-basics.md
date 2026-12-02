@@ -42,12 +42,12 @@ Outlook can subscribe to a Google calendar from the web. That view is read-only 
 
 ## Sources
 
-- [OGCS project site: quick start](https://www.outlookgooglecalendarsync.com/guide/quickstart)
-- [OGCS project site: install guide](https://www.outlookgooglecalendarsync.com/guide/install)
+- [OGCS project site: Quick Start Guide](https://www.outlookgooglecalendarsync.com/guide/quickstart)
+- [OGCS project site: Application Versions](https://www.outlookgooglecalendarsync.com/guide/install)
 - [OGCS wiki: FAQs](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs)
 - [OGCS wiki: Limitations](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Limitations)
 - [OGCS wiki: Known issues](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Known-Issues)
-- [Microsoft Learn: One Outlook and add-ins](https://learn.microsoft.com/en-us/office/dev/add-ins/outlook/one-outlook)
-- [Microsoft Support: See your Google calendar in Outlook](https://support.microsoft.com/en-us/outlook/calendar/see-your-google-calendar-in-outlook)
+- [Microsoft Learn: Develop Outlook add-ins for the new Outlook on Windows](https://learn.microsoft.com/en-us/office/dev/add-ins/outlook/one-outlook)
+- [Microsoft Support: View your Google Calendar in Outlook](https://support.microsoft.com/en-us/outlook/calendar/see-your-google-calendar-in-outlook)
 
 Longer version, with more checks: https://syncdate.app/blog/outlook-google-calendar-sync-ogcs-guide

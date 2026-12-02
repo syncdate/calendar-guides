@@ -39,8 +39,8 @@ The phone shows both calendars together. It does not copy events between the acc
 ## Sources
 
 - [Microsoft Support: Connect Outlook and Apple iPhone calendars](https://support.microsoft.com/en-us/outlook/connect-outlook-and-apple-iphone-calendars)
-- [Apple Support: Set up calendar accounts on iPhone](https://support.apple.com/en-gb/guide/iphone/ipha0d932e96/ios)
-- [Apple Support: Move an event to another calendar on iPhone](https://support.apple.com/en-gb/guide/iphone/iph3d1110d4/ios)
-- [Apple Support: Change Calendar settings on iPhone](https://support.apple.com/en-gb/guide/iphone/iphc37be2016/ios)
+- [Apple Support: Set up mail, contacts, and calendar accounts on iPhone](https://support.apple.com/en-gb/guide/iphone/ipha0d932e96/ios)
+- [Apple Support: Set up multiple calendars on iPhone](https://support.apple.com/en-gb/guide/iphone/iph3d1110d4/ios)
+- [Apple Support: Change your Calendar settings on iPhone](https://support.apple.com/en-gb/guide/iphone/iphc37be2016/ios)
 
 Longer version, with more checks: https://syncdate.app/blog/add-outlook-calendar-to-iphone

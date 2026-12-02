@@ -41,7 +41,7 @@ We found no undo button for an import. If you imported into a new calendar, dele
 
 - [Microsoft Support: Export an Outlook calendar to Google Calendar](https://support.microsoft.com/en-us/outlook/export-an-outlook-calendar-to-google-calendar)
 - [Google Calendar Help: Import events to Google Calendar](https://support.google.com/calendar/answer/37118)
-- [Google Calendar Help: Fix problems with importing and exporting](https://support.google.com/calendar/answer/45654)
-- [Google Calendar Help: Remove or delete a calendar](https://support.google.com/calendar/answer/37188)
+- [Google Calendar Help: Fix problems importing](https://support.google.com/calendar/answer/45654)
+- [Google Calendar Help: Delete or unsubscribe from a calendar](https://support.google.com/calendar/answer/37188)
 
 Longer version, with more checks: https://syncdate.app/blog/transfer-outlook-calendar-to-google

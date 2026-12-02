@@ -34,9 +34,9 @@ Anyone with the link can see the calendar. If the link spreads too far, disable 
 ## Sources
 
 - [Microsoft Support: Share an Outlook calendar as view-only with others](https://support.microsoft.com/outlook/sharing/share-an-outlook-calendar-as-view-only-with-others)
-- [Microsoft Support: Introduction to publishing internet calendars](https://support.microsoft.com/en-us/outlook/introduction-to-publishing-internet-calendars)
-- [Microsoft Learn: Publish and subscribe to calendars](https://learn.microsoft.com/en-us/exchange/sharing/publish-subscribe-calendars)
-- [Microsoft Learn: Sharing policies](https://learn.microsoft.com/en-us/exchange/sharing/sharing-policies/sharing-policies)
-- [Google Calendar Help: Subscribe to someone else's calendar](https://support.google.com/calendar/answer/37100)
+- [Microsoft Support: Introduction to publishing Internet Calendars](https://support.microsoft.com/en-us/outlook/introduction-to-publishing-internet-calendars)
+- [Microsoft Learn: Publish and subscribe to calendars in Exchange Online](https://learn.microsoft.com/en-us/exchange/sharing/publish-subscribe-calendars)
+- [Microsoft Learn: Sharing policies in Exchange Online](https://learn.microsoft.com/en-us/exchange/sharing/sharing-policies/sharing-policies)
+- [Google Calendar Help: Subscribe to someone else’s calendar](https://support.google.com/calendar/answer/37100)
 
 Longer version, with more checks: https://syncdate.app/blog/outlook-calendar-in-google-calendar

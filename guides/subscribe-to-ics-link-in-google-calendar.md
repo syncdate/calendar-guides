@@ -31,6 +31,8 @@ Google publishes no refresh time for a calendar added by URL. The help pages lis
 2. **The link starts with `webcal://`.** Change `webcal://` to `https://` and add it again.
 3. **The source made a new link.** Copy a fresh link from the source.
 4. **The feed needs a sign-in.** Google says you can only add a calendar by link if that calendar is public. If the link asks for a sign-in, Google cannot read it.
+
+   Google's rule is about adding another person's calendar by link. A Google calendar's "Secret address in iCal format" is a different link. Google says it gives another application read-only access to your calendar, that only you should know it, and that **Reset** makes a new address if it leaks ([Google Calendar Help: Sync your calendar with another computer application](https://support.google.com/calendar/answer/37648)). Google's pages do not say whether the From URL box accepts a secret address. Test it with one calendar.
 5. **Wrong week.** Move to a week that has events.
 
 ## On a phone
@@ -50,9 +52,9 @@ To remove it:
 
 ## Sources
 
-- [Google Calendar Help: Subscribe to someone else's calendar](https://support.google.com/calendar/answer/37100)
+- [Google Calendar Help: Subscribe to someone else’s calendar](https://support.google.com/calendar/answer/37100)
 - [Google Calendar Help: Import events to Google Calendar](https://support.google.com/calendar/answer/37118)
-- [Google Calendar Help: Remove or delete a calendar](https://support.google.com/calendar/answer/37188)
-- [Google Calendar Help: Find missing calendars or events](https://support.google.com/calendar/answer/6261951)
+- [Google Calendar Help: Delete or unsubscribe from a calendar](https://support.google.com/calendar/answer/37188)
+- [Google Calendar Help: Fix sync problems with the Google Calendar app](https://support.google.com/calendar/answer/6261951)
 
 Longer version, with more checks: https://syncdate.app/blog/subscribe-ics-google-calendar
